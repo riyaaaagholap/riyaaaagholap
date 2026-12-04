@@ -1,153 +1,117 @@
-&#x20;\<!--
-&#x20; RIYA GHOLAP | GITHUB PROFILE README
-&#x20; Repository: riyaaaagholap
-\-->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:30105C,100:7B2FF7&height=220&section=header&text=RIYA%20GHOLAP&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20IDEAS%20INTO%20INTELLIGENT%20SOLUTIONS&descAlignY=58&descSize=13&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,50:30105C,100:7B2FF7\&height=220\&section=header\&text=RIYA%20GHOLAP\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=38\&desc=BUILDING%20IDEAS%20INTO%20INTELLIGENT%20SOLUTIONS\&descAlignY=58\&descSize=13\&animation=fadeIn)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17112D,50:542C91,100:087E8B&height=190&section=header&text=RIYA%20GHOLAP&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Innovator&descAlignY=60&descSize=16" width="100%" />
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)"> \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Developer+%7C+Builder+%7C+Technology+Enthusiast;Exploring+AI%2C+Software+%26+Business;Turning+Curiosity+Into+Creation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Engineering+Student;Developer+%7C+Builder+%7C+Technology+Enthusiast;Exploring+AI%2C+Software+%26+Business;Turning+Curiosity+Into+Creation)." alt="Typing SVG" /> \</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=550&lines=Exploring+AI+%26+Software;Building+Ideas+Into+Products;Learning+Through+Experimentation" />
 
-\<br/>
+*Turning curiosity into creation.*
 
-\<a href="[https://github.com/riyaaaagholap](https://github.com/riyaaaagholap)"> \<img src="[https://img.shields.io/badge/GitHub-09090F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-09090F?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/riyagholap/](https://www.linkedin.com/in/riyagholap/)"> \<img src="[https://img.shields.io/badge/LinkedIn-09090F?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-09090F?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" /> \</a> \<img src="[https://komarev.com/ghpvc/?username=riyaaaagholap&style=for-the-badge&color=7B2FF7&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=riyaaaagholap\&style=for-the-badge\&color=7B2FF7\&label=PROFILE+VIEWS)" />
-
-\</div>
+</div>
 
 ---
 
-## `01` / ABOUT ME
+## 👩🏻‍💻 About Me
 
-Hey! I'm **Riya Gholap**, a first-year Computer Science Engineering student at **ITM Skills University**.
+I'm a first-year **Computer Science Engineering student at ITM Skills University**, interested in building technology-driven solutions and turning ideas into practical products.
 
-I'm interested in exploring how technology, intelligent systems, and business innovation intersect.
+I enjoy exploring the intersection of **software development, Artificial Intelligence and business innovation**. I believe in learning by building, experimenting and solving real-world problems.
 
-I enjoy going beyond tutorials — experimenting with ideas, building applications, and understanding how technology can solve real-world challenges.
+- 💻 Exploring software development and intelligent systems.
+- 🚀 Building projects and participating in hackathons.
+- 🔍 Interested in research, product development and problem-solving.
+- 🌱 Always learning, experimenting and improving.
 
-- 🎓 Pursuing B.Tech in Computer Science Engineering.
-- 💻 Building web applications and AI-powered tools.
-- 🧠 Exploring AI, software development and emerging technologies.
-- 🚀 Interested in product development, innovation and entrepreneurship.
-- 🌱 Currently strengthening my foundations in programming and software engineering.
+## ⚡ Tech Stack
 
-> "Curiosity may introduce you to a subject, but discipline is what takes you deeper into it."
+**Languages**
 
----
-
-## `02` / TECH STACK
-
-**Languages & Web Development**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=python,html,css,js&theme=dark](https://skillicons.dev/icons?i=python,html,css,js\&theme=dark)" /> \</p>
+<img src="https://skillicons.dev/icons?i=python,html,css,js" />
 
 **Frameworks & Tools**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=flask,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=flask,git,github,vscode\&theme=dark)" /> \</p>
+<img src="https://skillicons.dev/icons?i=flask,git,github,vscode" />
 
-**Areas I'm Exploring**
+**Currently Exploring**
 
+`Machine Learning` `Explainable AI` `Agentic AI` `Prompt Engineering` `UI/UX`
 
+## 🚀 Featured Projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\
+### ⏱️ FocusFlow
 
+A Pomodoro productivity app with focus sessions, stopwatch, lap tracking, progress ring and sound alerts.
 
----
+**Stack:** HTML · CSS · JavaScript
 
-## `03` / FEATURED PROJECTS
+<a href="https://github.com/riyaaaagholap/FocusFlow">Explore Project →</a>
 
-A collection of applications and technical projects I've worked on through experimentation, problem-solving and hands-on development.
+</td>
+<td width="50%" valign="top">
 
-### 🟣 FocusFlow — Pomodoro Productivity App
+### 🍒 DINE DESIGN
 
-A productivity application designed around focused work sessions and structured breaks.
+An AI-powered menu studio for generating descriptions, organizing categories and creating promotional content.
 
-- 25/5 Pomodoro timer.
-- Stopwatch and lap tracking.
-- Progress ring and sound alerts.
-- Built using HTML, CSS and JavaScript.
+**Stack:** Python · Flask · HTML · CSS · JavaScript
 
-\<a href="[https://github.com/riyaaaagholap/FocusFlow](https://github.com/riyaaaagholap/FocusFlow)"> \<img src="[https://img.shields.io/badge/VIEW_PROJECT-7B2FF7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-7B2FF7?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/riyaaaagholap/Dine-Design">Explore Project →</a>
 
-### 🍒 DINE DESIGN — AI Menu Studio
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-An AI-powered menu creation platform designed to help restaurants generate engaging menu content.
+### 🛡️ SHADOW
 
-- AI-generated food descriptions.
-- Automatic menu categorization.
-- Promotional content generation.
-- Live menu preview and custom themes.
-- PDF export and QR code generation.
-- Built using Python, Flask, HTML, CSS and JavaScript.
+A cybersecurity project exploring explainable phishing and malicious website detection using hybrid feature fusion.
 
-\<a href="[https://github.com/riyaaaagholap/Dine-Design](https://github.com/riyaaaagholap/Dine-Design)"> \<img src="[https://img.shields.io/badge/VIEW_PROJECT-7B2FF7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-7B2FF7?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+**Focus:** Cybersecurity · AI · Explainability
 
-### 🛡️ SHADOW — AI-Powered Threat Detection
+</td>
+<td width="50%" valign="top">
 
-A cybersecurity hackathon project focused on identifying phishing and malicious websites using intelligent threat detection.
+### 🌊 OceanX
 
-- SHADOW-HF (Hybrid Feature Fusion) architecture.
-- URL, webpage, behavioural and threat-intelligence signals.
-- Explainable risk classification: Low, Uncertain and High.
-- Browser extension and web dashboard concept.
-- Focus on transparent and explainable cybersecurity decisions.
+An ocean visualization hackathon project focused on maritime data visualization, UI/UX research and interactive data storytelling.
 
-### 🌊 OceanX — Ocean Visualization
+**Focus:** Visualization · UI/UX · Innovation
 
-A hackathon project focused on ocean visualization, maritime data exploration and interactive visual storytelling.
+</td>
+</tr>
+</table>
 
-- Ocean and maritime data visualization.
-- UI/UX research and visualization design.
-- Interactive presentation of complex information.
-- Focus on making maritime insights easier to understand.
+## 📈 GitHub Analytics
 
----
+<div align="center">
 
-## `04` / GITHUB ANALYTICS
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=riyaaaagholap&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE" />
 
-\<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyaaaagholap&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=riyaaaagholap&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090F&title_color=A78BFA&icon_color=7B2FF7&text_color=E2E8F0](https://github-readme-stats.vercel.app/api?username=riyaaaagholap\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=09090F\&title_color=A78BFA\&icon_color=7B2FF7\&text_color=E2E8F0)" />
+<img src="https://streak-stats.demolab.com?user=riyaaaagholap&theme=tokyonight&hide_border=true&background=0D1117" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=riyaaaagholap&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090F&title_color=A78BFA&text_color=E2E8F0](https://github-readme-stats.vercel.app/api/top-langs/?username=riyaaaagholap\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=09090F\&title_color=A78BFA\&text_color=E2E8F0)" />
+</div>
 
-\<br/>
+## 🌐 Let's Connect
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=riyaaaagholap&theme=tokyonight&hide_border=true&background=09090F&ring=7B2FF7&fire=A78BFA&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=riyaaaagholap\&theme=tokyonight\&hide_border=true\&background=09090F\&ring=7B2FF7\&fire=A78BFA\&currStreakLabel=A78BFA)" />
+<div align="center">
 
-\<br/>
+<a href="https://www.linkedin.com/in/riyagholap/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/riyaaaagholap">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=riyaaaagholap&bg_color=09090F&color=A78BFA&line=7B2FF7&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=riyaaaagholap\&bg_color=09090F\&color=A78BFA\&line=7B2FF7\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+<br/><br/>
 
-\</div>
+*"Curiosity may introduce you to a subject, but discipline is what takes you deeper into it."*
 
----
+</div>
 
-## `05` / WHAT'S NEXT?
-
-- Building stronger programming foundations.
-- Developing and documenting meaningful projects.
-- Exploring new technologies and development frameworks.
-- Improving software engineering and problem-solving skills.
-- Working towards industry experience and internships.
-
----
-
-## `06` / LET'S CONNECT
-
-I'm always interested in connecting with developers, innovators and people who enjoy building things.
-
-\<div align="center">
-
-\<a href="[https://www.linkedin.com/in/riyagholap/](https://www.linkedin.com/in/riyagholap/)"> \<img src="[https://img.shields.io/badge/CONNECT_ON_LINKEDIN-7B2FF7?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-7B2FF7?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
-
-\<a href="[https://github.com/riyaaaagholap](https://github.com/riyaaaagholap)"> \<img src="[https://img.shields.io/badge/EXPLORE_MY_GITHUB-181825?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_GITHUB-181825?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
-
-\<br/>\<br/>
-
-**BUILD. EXPLORE. QUESTION. REPEAT.**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:30105C,100:09090F&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7B2FF7,50:30105C,100:09090F\&height=110\&section=footer)" width="100%" />
-
-\</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087E8B,50:542C91,100:17112D&height=110&section=footer" width="100%" />
